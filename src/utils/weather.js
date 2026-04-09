@@ -1,0 +1,33 @@
+export const weatherMap = {
+  0: { icon: "☀️", label: "Clear Sky" },
+  1: { icon: "🌤️", label: "Mainly Clear" },
+  2: { icon: "⛅", label: "Partly Cloudy" },
+  3: { icon: "☁️", label: "Overcast" },
+  45: { icon: "🌫️", label: "Fog" },
+  48: { icon: "🌁", label: "Depositing Rime Fog" },
+  51: { icon: "🌦️", label: "Light Drizzle" },
+  53: { icon: "🌦️", label: "Moderate Drizzle" },
+  55: { icon: "🌧️", label: "Dense Drizzle" },
+  56: { icon: "🌧️", label: "Light Freezing Drizzle" },
+  57: { icon: "🌧️", label: "Dense Freezing Drizzle" },
+  61: { icon: "🌧️", label: "Slight Rain" },
+  63: { icon: "🌧️", label: "Moderate Rain" },
+  65: { icon: "🌧️", label: "Heavy Rain" },
+  66: { icon: "🌨️", label: "Light Freezing Rain" },
+  67: { icon: "🌨️", label: "Heavy Freezing Rain" },
+  71: { icon: "❄️", label: "Slight Snow Fall" },
+  73: { icon: "❄️", label: "Moderate Snow Fall" },
+  75: { icon: "❄️", label: "Heavy Snow Fall" },
+  77: { icon: "🌨️", label: "Snow Grains" },
+  80: { icon: "🌧️", label: "Slight Rain Showers" },
+  81: { icon: "🌧️", label: "Moderate Rain Showers" },
+  82: { icon: "🌧️", label: "Violent Rain Showers" },
+  85: { icon: "🌨️", label: "Slight Snow Showers" },
+  86: { icon: "🌨️", label: "Heavy Snow Showers" },
+  95: { icon: "🌩️", label: "Thunderstorm" },
+  96: { icon: "⛈️", label: "Thunderstorm with Slight Hail" },
+  99: { icon: "⛈️", label: "Thunderstorm with Heavy Hail" },
+};
+
+export const getWeatherInfo = (code) =>
+  weatherMap[code] ?? { icon: "❓", label: "Unknown" };
